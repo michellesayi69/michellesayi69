@@ -43,7 +43,7 @@ Expected Graduation: June 2027
 
 ## Languages
 
-- English
+- English — PTE Academic: 79
 - Chinese — HSK 4 (212/300)
 
 ---
